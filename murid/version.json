@@ -1,6 +1,6 @@
 {
-  "versionCode": 2013,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/LtxdNox/Les-Update/releases/download/murid-v1.5.0/murid-les.apk",
-  "changelog": "Fitur baru: pembaruan otomatis (OTA). Aplikasi kini bisa memeriksa versi terbaru dan mengunduh pembaruan langsung dari Beranda."
+  "versionCode": 2014,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/LtxdNox/Les-Update/releases/download/murid-v1.6.0/murid-les.apk",
+  "changelog": "Notifikasi push aktif: kamu langsung menerima pemberitahuan saat ada soal baru dari Bu Ani dan saat izin ujian ulang disetujui, tanpa harus membuka aplikasi."
 }
