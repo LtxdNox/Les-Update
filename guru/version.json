@@ -1,5 +1,5 @@
 {
-  "versionCode": 20,
+  "versionCode": 2020,
   "versionName": "1.7.0",
   "apkUrl": "https://github.com/LtxdNox/Les-Update/releases/download/guru-v1.7.0/guru-les.apk",
   "changelog": "Fitur baru: pembaruan otomatis (OTA). Aplikasi kini bisa memeriksa versi terbaru dan mengunduh pembaruan langsung dari dalam aplikasi. Termasuk perbaikan simpan hasil konversi soal dari v1.6.1."
