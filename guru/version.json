@@ -1,6 +1,6 @@
 {
-  "versionCode": 2021,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/LtxdNox/Les-Update/releases/download/guru-v1.8.0/guru-les.apk",
-  "changelog": "Notifikasi push aktif: Ibu Guru menerima pemberitahuan langsung saat ada siswa yang meminta izin ujian ulang, tanpa harus membuka aplikasi."
+  "versionCode": 2023,
+  "versionName": "1.9.1",
+  "apkUrl": "https://github.com/LtxdNox/Les-Update/releases/download/guru-v1.9.1/guru-les.apk",
+  "changelog": "Nilai murid kini ditampilkan per mata pelajaran (IPAS sendiri, Al-Qur'an Hadis sendiri), ada tombol Lihat Jawaban untuk meninjau jawaban murid pada pengerjaan pertama maupun setelah remidi, dan absensi kini berada di menu Absensi Murid sendiri."
 }
