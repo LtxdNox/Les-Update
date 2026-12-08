@@ -1,6 +1,6 @@
 {
-  "versionCode": 2023,
-  "versionName": "1.9.1",
-  "apkUrl": "https://github.com/LtxdNox/Les-Update/releases/download/guru-v1.9.1/guru-les.apk",
-  "changelog": "Nilai murid kini ditampilkan per mata pelajaran (IPAS sendiri, Al-Qur'an Hadis sendiri), ada tombol Lihat Jawaban untuk meninjau jawaban murid pada pengerjaan pertama maupun setelah remidi, dan absensi kini berada di menu Absensi Murid sendiri."
+  "versionCode": 2027,
+  "versionName": "1.10.3",
+  "apkUrl": "https://github.com/LtxdNox/Les-Update/releases/download/guru-v1.10.3/guru-les.apk",
+  "changelog": "Tampilan baru Ocean Blue: tema biru laut modern di semua layar, kalender absensi murid, tombol Lihat Jawaban lebih menonjol, dan kartu nilai Tinjau Jawaban dengan gradasi ungu-oranye."
 }
