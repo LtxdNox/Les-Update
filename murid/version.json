@@ -1,6 +1,6 @@
 {
-  "versionCode": 2022,
-  "versionName": "1.8.6",
-  "apkUrl": "https://github.com/LtxdNox/Les-Update/releases/download/murid-v1.8.6/murid-les.apk",
-  "changelog": "Tulisan di bawah Nilai Akhir kini berbunyi Nilai rata-rata keseluruhanmu saat ini."
+  "versionCode": 2024,
+  "versionName": "1.8.8",
+  "apkUrl": "https://github.com/LtxdNox/Les-Update/releases/download/murid-v1.8.8/murid-les.apk",
+  "changelog": "Beranda lebih ramping, menu Nilai Saya dan Absensi transparan seperti kaca dengan ikon 3D, dan Cek Pembaruan Aplikasi pindah ke menu Profil. Tarik layar ke bawah untuk memuat ulang."
 }
